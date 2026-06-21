@@ -1,0 +1,38 @@
+[
+    {
+        "label": "gymnasium",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "gymnasium",
+        "description": "gymnasium",
+        "detail": "gymnasium",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "torch",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "torch",
+        "description": "torch",
+        "detail": "torch",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "check_env",
+        "description": "check_env",
+        "peekOfCode": "def main() -> None:\n    print(f\"NumPy {np.__version__}\")\n    print(f\"PyTorch {torch.__version__}  (CUDA available: {torch.cuda.is_available()})\")\n    env = gym.make(\"CartPole-v1\")\n    obs, info = env.reset(seed=0)\n    print(f\"\\nCartPole-v1 loaded.\")\n    print(f\"  observation space: {env.observation_space}\")\n    print(f\"  action space:      {env.action_space}\")\n    # take 5 random steps just to confirm the loop runs\n    total_reward = 0.0",
+        "detail": "check_env",
+        "documentation": {}
+    }
+]
